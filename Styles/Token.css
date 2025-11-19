@@ -1,0 +1,104 @@
+﻿/* Patient Info */
+.patient-info {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+    .patient-info:hover {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transform: translateY(-2px);
+    }
+
+    .patient-info h3 {
+        color: #2c3e50;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .patient-info p {
+        margin: 5px 0;
+        font-size: 0.9rem;
+        color: #2c3e50;
+    }
+.service-list {
+    background: #fff;
+    border-radius: 8px;
+    padding: 5px 15px 15px 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+    .service-list:hover {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transform: translateY(-2px);
+    }
+
+    .service-list h3 {
+        color: #2c3e50;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+/* Service Table */
+.service-table {
+    width: 100%;
+    border-collapse: collapse;
+    padding:10px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+    .service-table th {
+        background: linear-gradient(135deg, #3498db, #2980b9);
+        color: white;
+        font-weight: 600;
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+        padding: 10px;
+        text-align: left;
+        border: none;
+    }
+
+    .service-table td {
+        padding: 10px;
+        text-align: left;
+        border-bottom: 1px solid #ecf0f1;
+        color: #2c3e50;
+        font-size: 0.9rem;
+    }
+
+    .service-table tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+
+    .service-table tr:hover {
+        background-color: #e8f4fd;
+        transition: background-color 0.3s ease;
+    }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .patient-info, .service-list {
+        padding: 10px;
+        grid-template-columns: 1fr;
+    }
+
+    .service-table {
+        font-size: 0.9rem;
+    }
+}

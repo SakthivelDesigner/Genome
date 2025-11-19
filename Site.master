@@ -1,0 +1,113 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.Master.cs" Inherits="Site" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> - HealthCare System</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    
+    <!-- Custom Styles -->
+    <link href="~/Styles/Site.css" rel="stylesheet" />
+    
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="app">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-content">
+                    <div class="logo">
+                        <div class="logo-full">
+                            <img src="images/DrMohanLogo.png" alt="DMDSC Logo" style="height:50px;width:200px;align-items: center;" />
+                        </div>
+                    </div>
+                    <div class="header-actions">
+                        <asp:LinkButton ID="btnNotification" runat="server" CssClass="notification-btn">
+                            <i class="fas fa-bell"></i>
+                        </asp:LinkButton>
+                        <div class="user-profile">
+                            <div class="user-avatar"></div>
+                            <span>Admin</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- App Body -->
+            <div class="app-body">
+                <!-- Sidebar -->
+<!-- Sidebar -->
+<aside class="sidebar">
+    <nav class="sidebar-nav">
+        <ul class="nav-menu">
+            <li id="liDashboard" runat="server" class="nav-item">
+                <a href="Dashboard.aspx" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li id="liBookings" runat="server" class="nav-item">
+                <a href="Bookings.aspx" class="nav-link">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Bookings</span>
+                </a>
+            </li>
+            <li id="liPatients" runat="server" class="nav-item">
+                <a href="Patients.aspx" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    <span>Patients</span>
+                </a>
+            </li>
+            <li id="liPayments" runat="server" class="nav-item">
+                <a href="Payments.aspx" class="nav-link">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Payments</span>
+                </a>
+            </li>
+            <li id="liReports" runat="server" class="nav-item">
+                <a href="Reports.aspx" class="nav-link">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reports</span>
+                </a>
+            </li>
+            <li id="liSettings" runat="server" class="nav-item">
+                <a href="Settings.aspx" class="nav-link">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</aside>
+
+                <!-- Main Content -->
+                <main class="main-content">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                    </asp:ContentPlaceHolder>
+                </main>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-content">
+                    <p>&copy; <%: DateTime.Now.Year %> HealthCare System. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#!">Privacy Policy</a>
+                        <a href="#!">Terms of Service</a>
+                        <a href="#!">Contact Us</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </form>
+
+    <asp:ContentPlaceHolder ID="scripts" runat="server">
+    </asp:ContentPlaceHolder>
+</body>
+</html>

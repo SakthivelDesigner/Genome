@@ -1,0 +1,76 @@
+/*===================
+Color : GREEN 
+*==================*/
+
+.proclinic-bg {
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.proclinic-text-color{
+	color: #0959a9;
+}
+.pagination .page-link {
+	color: #0959a9;
+}
+.pagination .page-item.active .page-link {
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+	border-color: #ffffff;
+}
+.btn-primary {
+    background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    border-color: #ffffff;
+}
+.btn-primary:hover {
+    background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+	opacity: 0.75;
+}
+.text-round {
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.btn-outline-primary {
+    color: #0959a9;
+    border-color: #ffffff;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.btn-hero-primary{
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+	border-color: #fff;
+}
+.media h5{
+	color: #0959a9;
+}
+#faq2 .block-header{
+	background: #0959a9;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to right, ##0959a9, #0959a9);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to right, ##0959a9, #0959a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+#faq1 .block-header {
+    color: #0959a9;
+}
+.widget-title{
+	color: #0959a9;
+}
+.pricing-h2{
+	color: #0959a9;
+}
+.pagination .page-link [class^="ti-"], [class*=" ti-"] {
+	color: #0959a9;
+}
+.block-title-new [class^="ti-"], .block-title-new [class*=" ti-"]{
+	color: #0959a9;
+}
